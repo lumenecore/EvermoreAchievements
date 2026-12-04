@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:adventures/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:frog_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.adventures.something_spicy.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.adventures.something_spicy.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

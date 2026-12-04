@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:target"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.two_in_one.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.two_in_one.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:craft/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.craft.eureka.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.craft.eureka.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

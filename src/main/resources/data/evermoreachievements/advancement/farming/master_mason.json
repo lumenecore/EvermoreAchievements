@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:stonecutter"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.master_mason.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.master_mason.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

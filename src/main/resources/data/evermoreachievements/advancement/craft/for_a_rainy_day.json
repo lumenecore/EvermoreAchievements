@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:craft/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:coal"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.craft.for_a_rainy_day.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.craft.for_a_rainy_day.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

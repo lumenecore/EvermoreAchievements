@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:craft/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:raw_copper"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.craft.not_all_that_glitters.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.craft.not_all_that_glitters.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

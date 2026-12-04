@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:challenges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_pigstep"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.challenges.hellish_disco.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.challenges.hellish_disco.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

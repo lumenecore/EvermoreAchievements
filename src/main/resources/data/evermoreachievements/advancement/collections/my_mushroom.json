@@ -1,0 +1,46 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:red_mushroom"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.my_mushroom.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.my_mushroom.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "red_mushroom": {
+      "trigger": "minecraft:impossible"
+    },
+    "brown_mushroom": {
+      "trigger": "minecraft:impossible"
+    },
+    "crimson_fungus": {
+      "trigger": "minecraft:impossible"
+    },
+    "warped_fungus": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "red_mushroom"
+    ],
+    [
+      "brown_mushroom"
+    ],
+    [
+      "crimson_fungus"
+    ],
+    [
+      "warped_fungus"
+    ]
+  ]
+}

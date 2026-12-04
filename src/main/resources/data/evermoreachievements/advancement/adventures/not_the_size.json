@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:adventures/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.adventures.not_the_size.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.adventures.not_the_size.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

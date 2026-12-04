@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:challenges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_axe"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.challenges.no_scratch.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.challenges.no_scratch.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

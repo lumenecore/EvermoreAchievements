@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:craft/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:name_tag"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.craft.introducing.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.craft.introducing.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

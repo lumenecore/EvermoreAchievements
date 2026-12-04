@@ -1,0 +1,100 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_apple"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.second_chance.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.second_chance.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "profession_armorer": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_librarian": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_farmer": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_weaponsmith": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_toolsmith": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_fletcher": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_cleric": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_cartographer": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_mason": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_fisherman": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_butcher": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_shepherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "profession_leatherworker": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "profession_armorer"
+    ],
+    [
+      "profession_librarian"
+    ],
+    [
+      "profession_farmer"
+    ],
+    [
+      "profession_weaponsmith"
+    ],
+    [
+      "profession_toolsmith"
+    ],
+    [
+      "profession_fletcher"
+    ],
+    [
+      "profession_cleric"
+    ],
+    [
+      "profession_cartographer"
+    ],
+    [
+      "profession_mason"
+    ],
+    [
+      "profession_fisherman"
+    ],
+    [
+      "profession_butcher"
+    ],
+    [
+      "profession_shepherd"
+    ],
+    [
+      "profession_leatherworker"
+    ]
+  ]
+}

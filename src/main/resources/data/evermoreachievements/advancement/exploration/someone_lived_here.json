@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:cobweb"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.someone_lived_here.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.someone_lived_here.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

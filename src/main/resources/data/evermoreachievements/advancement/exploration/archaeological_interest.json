@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:suspicious_gravel"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.archaeological_interest.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.archaeological_interest.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

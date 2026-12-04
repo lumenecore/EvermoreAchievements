@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:adventures/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_boots"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.adventures.soul_speed_marathon.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.adventures.soul_speed_marathon.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

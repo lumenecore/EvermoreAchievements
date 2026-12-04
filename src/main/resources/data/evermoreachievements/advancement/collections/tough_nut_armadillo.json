@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:armadillo_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.tough_nut_armadillo.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.tough_nut_armadillo.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:adventures/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:trident"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.adventures.gift_of_the_sea_king.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.adventures.gift_of_the_sea_king.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

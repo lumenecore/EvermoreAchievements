@@ -1,0 +1,38 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_axe"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.total_rout.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.total_rout.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "raid_pillager": {
+      "trigger": "minecraft:impossible"
+    },
+    "raid_vindicator": {
+      "trigger": "minecraft:impossible"
+    },
+    "raid_evoker": {
+      "trigger": "minecraft:impossible"
+    },
+    "raid_witch": {
+      "trigger": "minecraft:impossible"
+    },
+    "raid_ravager": {
+      "trigger": "minecraft:impossible"
+    },
+    "raid_vex": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

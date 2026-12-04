@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:adventures/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:wet_sponge"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.adventures.dry_spell.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.adventures.dry_spell.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

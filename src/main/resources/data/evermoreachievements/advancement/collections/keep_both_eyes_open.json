@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:creaking_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.keep_both_eyes_open.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.keep_both_eyes_open.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

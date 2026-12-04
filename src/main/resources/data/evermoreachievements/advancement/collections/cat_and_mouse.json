@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:ocelot_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.cat_and_mouse.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.cat_and_mouse.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

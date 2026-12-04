@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:composter"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.master_farmer.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.master_farmer.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

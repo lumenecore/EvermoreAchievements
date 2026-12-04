@@ -1,0 +1,28 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:splash_potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:invisibility"
+        }
+      }
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.disappearing_trick.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.disappearing_trick.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

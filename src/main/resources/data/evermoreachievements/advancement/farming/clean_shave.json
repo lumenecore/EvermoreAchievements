@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shears"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.clean_shave.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.clean_shave.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.horn_of_plenty.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.horn_of_plenty.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "horn_ponder_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_sing_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_seek_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_feel_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_admire_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_call_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_yearn_goat_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "horn_dream_goat_horn": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "horn_ponder_goat_horn"
+    ],
+    [
+      "horn_sing_goat_horn"
+    ],
+    [
+      "horn_seek_goat_horn"
+    ],
+    [
+      "horn_feel_goat_horn"
+    ],
+    [
+      "horn_admire_goat_horn"
+    ],
+    [
+      "horn_call_goat_horn"
+    ],
+    [
+      "horn_yearn_goat_horn"
+    ],
+    [
+      "horn_dream_goat_horn"
+    ]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.taste_and_color.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.taste_and_color.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "potion_healing": {
+      "trigger": "minecraft:impossible"
+    },
+    "potion_fire_resistance": {
+      "trigger": "minecraft:impossible"
+    },
+    "potion_water_breathing": {
+      "trigger": "minecraft:impossible"
+    },
+    "potion_swiftness": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

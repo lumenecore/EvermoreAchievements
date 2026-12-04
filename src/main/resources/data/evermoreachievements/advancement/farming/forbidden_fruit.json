@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:cookie"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.forbidden_fruit.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.forbidden_fruit.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

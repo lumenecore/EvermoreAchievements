@@ -1,0 +1,262 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_carrot"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.fox_heart.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.fox_heart.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "food_apple": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_baked_potato": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_beetroot": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_beetroot_soup": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_bread": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_carrot": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_chorus_fruit": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_chicken": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_cod": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_mutton": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_porkchop": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_rabbit": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_salmon": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cookie": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_dried_kelp": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_enchanted_golden_apple": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_glow_berries": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_golden_apple": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_golden_carrot": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_honey_bottle": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_melon_slice": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_mushroom_stew": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_poisonous_potato": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_potato": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_pufferfish": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_pumpkin_pie": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_rabbit_stew": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_beef": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_chicken": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cod": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_mutton": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_porkchop": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_rabbit": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_salmon": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_rotten_flesh": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_spider_eye": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_cooked_beef": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_suspicious_stew": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_sweet_berries": {
+      "trigger": "minecraft:impossible"
+    },
+    "food_tropical_fish": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "food_apple"
+    ],
+    [
+      "food_baked_potato"
+    ],
+    [
+      "food_beetroot"
+    ],
+    [
+      "food_beetroot_soup"
+    ],
+    [
+      "food_bread"
+    ],
+    [
+      "food_carrot"
+    ],
+    [
+      "food_chorus_fruit"
+    ],
+    [
+      "food_cooked_chicken"
+    ],
+    [
+      "food_cooked_cod"
+    ],
+    [
+      "food_cooked_mutton"
+    ],
+    [
+      "food_cooked_porkchop"
+    ],
+    [
+      "food_cooked_rabbit"
+    ],
+    [
+      "food_cooked_salmon"
+    ],
+    [
+      "food_cookie"
+    ],
+    [
+      "food_dried_kelp"
+    ],
+    [
+      "food_enchanted_golden_apple"
+    ],
+    [
+      "food_glow_berries"
+    ],
+    [
+      "food_golden_apple"
+    ],
+    [
+      "food_golden_carrot"
+    ],
+    [
+      "food_honey_bottle"
+    ],
+    [
+      "food_melon_slice"
+    ],
+    [
+      "food_mushroom_stew"
+    ],
+    [
+      "food_poisonous_potato"
+    ],
+    [
+      "food_potato"
+    ],
+    [
+      "food_pufferfish"
+    ],
+    [
+      "food_pumpkin_pie"
+    ],
+    [
+      "food_rabbit_stew"
+    ],
+    [
+      "food_beef"
+    ],
+    [
+      "food_chicken"
+    ],
+    [
+      "food_cod"
+    ],
+    [
+      "food_mutton"
+    ],
+    [
+      "food_porkchop"
+    ],
+    [
+      "food_rabbit"
+    ],
+    [
+      "food_salmon"
+    ],
+    [
+      "food_rotten_flesh"
+    ],
+    [
+      "food_spider_eye"
+    ],
+    [
+      "food_cooked_beef"
+    ],
+    [
+      "food_suspicious_stew"
+    ],
+    [
+      "food_sweet_berries"
+    ],
+    [
+      "food_tropical_fish"
+    ]
+  ]
+}

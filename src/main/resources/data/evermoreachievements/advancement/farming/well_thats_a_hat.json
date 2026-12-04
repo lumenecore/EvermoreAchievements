@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:farming/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:brown_mushroom"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.farming.well_thats_a_hat.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.farming.well_thats_a_hat.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

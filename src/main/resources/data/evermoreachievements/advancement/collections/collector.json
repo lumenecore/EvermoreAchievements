@@ -1,0 +1,58 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:piglin_head"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.collector.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.collector.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "head_creeper_head": {
+      "trigger": "minecraft:impossible"
+    },
+    "head_skeleton_skull": {
+      "trigger": "minecraft:impossible"
+    },
+    "head_wither_skeleton_skull": {
+      "trigger": "minecraft:impossible"
+    },
+    "head_zombie_head": {
+      "trigger": "minecraft:impossible"
+    },
+    "head_piglin_head": {
+      "trigger": "minecraft:impossible"
+    },
+    "head_dragon_head": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "head_creeper_head"
+    ],
+    [
+      "head_skeleton_skull"
+    ],
+    [
+      "head_wither_skeleton_skull"
+    ],
+    [
+      "head_zombie_head"
+    ],
+    [
+      "head_piglin_head"
+    ],
+    [
+      "head_dragon_head"
+    ]
+  ]
+}

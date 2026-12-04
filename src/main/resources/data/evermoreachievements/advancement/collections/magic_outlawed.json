@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:evoker_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.magic_outlawed.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.magic_outlawed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

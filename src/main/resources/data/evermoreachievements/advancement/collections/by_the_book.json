@@ -1,0 +1,74 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:dune_armor_trim_smithing_template"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.by_the_book.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.by_the_book.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pattern_bolt": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_coast": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_dune": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_eye": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_flow": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_host": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_raiser": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_rib": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_sentry": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_shaper": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_silence": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_snout": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_spire": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_tide": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_vex": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_ward": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_wayfinder": {
+      "trigger": "minecraft:impossible"
+    },
+    "pattern_wild": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

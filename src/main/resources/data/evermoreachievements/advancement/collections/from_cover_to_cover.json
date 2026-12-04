@@ -1,0 +1,274 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.from_cover_to_cover.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.from_cover_to_cover.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "enchantment_aqua_affinity": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_bane_of_arthropods": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_binding_curse": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_blast_protection": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_breach": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_channeling": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_density": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_depth_strider": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_efficiency": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_feather_falling": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_fire_aspect": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_fire_protection": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_flame": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_fortune": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_frost_walker": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_impaling": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_infinity": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_knockback": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_looting": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_loyalty": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_luck_of_the_sea": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_lure": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_mending": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_multishot": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_piercing": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_power": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_projectile_protection": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_protection": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_punch": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_quick_charge": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_respiration": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_riptide": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_sharpness": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_silk_touch": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_smite": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_soul_speed": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_sweeping_edge": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_swift_sneak": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_thorns": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_unbreaking": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_vanishing_curse": {
+      "trigger": "minecraft:impossible"
+    },
+    "enchantment_wind_burst": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "enchantment_aqua_affinity"
+    ],
+    [
+      "enchantment_bane_of_arthropods"
+    ],
+    [
+      "enchantment_binding_curse"
+    ],
+    [
+      "enchantment_blast_protection"
+    ],
+    [
+      "enchantment_breach"
+    ],
+    [
+      "enchantment_channeling"
+    ],
+    [
+      "enchantment_density"
+    ],
+    [
+      "enchantment_depth_strider"
+    ],
+    [
+      "enchantment_efficiency"
+    ],
+    [
+      "enchantment_feather_falling"
+    ],
+    [
+      "enchantment_fire_aspect"
+    ],
+    [
+      "enchantment_fire_protection"
+    ],
+    [
+      "enchantment_flame"
+    ],
+    [
+      "enchantment_fortune"
+    ],
+    [
+      "enchantment_frost_walker"
+    ],
+    [
+      "enchantment_impaling"
+    ],
+    [
+      "enchantment_infinity"
+    ],
+    [
+      "enchantment_knockback"
+    ],
+    [
+      "enchantment_looting"
+    ],
+    [
+      "enchantment_loyalty"
+    ],
+    [
+      "enchantment_luck_of_the_sea"
+    ],
+    [
+      "enchantment_lure"
+    ],
+    [
+      "enchantment_mending"
+    ],
+    [
+      "enchantment_multishot"
+    ],
+    [
+      "enchantment_piercing"
+    ],
+    [
+      "enchantment_power"
+    ],
+    [
+      "enchantment_projectile_protection"
+    ],
+    [
+      "enchantment_protection"
+    ],
+    [
+      "enchantment_punch"
+    ],
+    [
+      "enchantment_quick_charge"
+    ],
+    [
+      "enchantment_respiration"
+    ],
+    [
+      "enchantment_riptide"
+    ],
+    [
+      "enchantment_sharpness"
+    ],
+    [
+      "enchantment_silk_touch"
+    ],
+    [
+      "enchantment_smite"
+    ],
+    [
+      "enchantment_soul_speed"
+    ],
+    [
+      "enchantment_sweeping_edge"
+    ],
+    [
+      "enchantment_swift_sneak"
+    ],
+    [
+      "enchantment_thorns"
+    ],
+    [
+      "enchantment_unbreaking"
+    ],
+    [
+      "enchantment_vanishing_curse"
+    ],
+    [
+      "enchantment_wind_burst"
+    ]
+  ]
+}

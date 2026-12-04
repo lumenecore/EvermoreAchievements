@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:warden_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.silence_is_golden.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.silence_is_golden.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

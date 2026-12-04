@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:challenges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shulker_shell"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.challenges.natural_selection.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.challenges.natural_selection.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

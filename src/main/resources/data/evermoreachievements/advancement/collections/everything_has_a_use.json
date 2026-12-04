@@ -1,0 +1,322 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_log"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.everything_has_a_use.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.everything_has_a_use.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "smelt_raw_iron": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_raw_copper": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_raw_gold": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_iron_ore": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_copper_ore": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_gold_ore": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_nether_gold_ore": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_ancient_debris": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_cobblestone": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_stone": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_stone_bricks": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_basalt": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_quartz_block": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_nether_bricks": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_polished_blackstone_bricks": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_sand": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_red_sand": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_clay_ball": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_netherrack": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_resin_clump": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_cactus": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_sea_pickle": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_wet_sponge": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_kelp": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_chorus_fruit": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_potato": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_beef": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_chicken": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_cod": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_mutton": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_porkchop": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_rabbit": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_salmon": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_white_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_orange_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_magenta_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_light_blue_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_yellow_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_lime_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_pink_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_gray_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_light_gray_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_cyan_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_purple_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_blue_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_brown_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_green_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_red_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_black_terracotta": {
+      "trigger": "minecraft:impossible"
+    },
+    "smelt_wood": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "smelt_raw_iron"
+    ],
+    [
+      "smelt_raw_copper"
+    ],
+    [
+      "smelt_raw_gold"
+    ],
+    [
+      "smelt_iron_ore"
+    ],
+    [
+      "smelt_copper_ore"
+    ],
+    [
+      "smelt_gold_ore"
+    ],
+    [
+      "smelt_nether_gold_ore"
+    ],
+    [
+      "smelt_ancient_debris"
+    ],
+    [
+      "smelt_cobblestone"
+    ],
+    [
+      "smelt_stone"
+    ],
+    [
+      "smelt_stone_bricks"
+    ],
+    [
+      "smelt_basalt"
+    ],
+    [
+      "smelt_quartz_block"
+    ],
+    [
+      "smelt_nether_bricks"
+    ],
+    [
+      "smelt_polished_blackstone_bricks"
+    ],
+    [
+      "smelt_sand"
+    ],
+    [
+      "smelt_red_sand"
+    ],
+    [
+      "smelt_clay_ball"
+    ],
+    [
+      "smelt_netherrack"
+    ],
+    [
+      "smelt_resin_clump"
+    ],
+    [
+      "smelt_cactus"
+    ],
+    [
+      "smelt_sea_pickle"
+    ],
+    [
+      "smelt_wet_sponge"
+    ],
+    [
+      "smelt_kelp"
+    ],
+    [
+      "smelt_chorus_fruit"
+    ],
+    [
+      "smelt_potato"
+    ],
+    [
+      "smelt_beef"
+    ],
+    [
+      "smelt_chicken"
+    ],
+    [
+      "smelt_cod"
+    ],
+    [
+      "smelt_mutton"
+    ],
+    [
+      "smelt_porkchop"
+    ],
+    [
+      "smelt_rabbit"
+    ],
+    [
+      "smelt_salmon"
+    ],
+    [
+      "smelt_white_terracotta"
+    ],
+    [
+      "smelt_orange_terracotta"
+    ],
+    [
+      "smelt_magenta_terracotta"
+    ],
+    [
+      "smelt_light_blue_terracotta"
+    ],
+    [
+      "smelt_yellow_terracotta"
+    ],
+    [
+      "smelt_lime_terracotta"
+    ],
+    [
+      "smelt_pink_terracotta"
+    ],
+    [
+      "smelt_gray_terracotta"
+    ],
+    [
+      "smelt_light_gray_terracotta"
+    ],
+    [
+      "smelt_cyan_terracotta"
+    ],
+    [
+      "smelt_purple_terracotta"
+    ],
+    [
+      "smelt_blue_terracotta"
+    ],
+    [
+      "smelt_brown_terracotta"
+    ],
+    [
+      "smelt_green_terracotta"
+    ],
+    [
+      "smelt_red_terracotta"
+    ],
+    [
+      "smelt_black_terracotta"
+    ],
+    [
+      "smelt_wood"
+    ]
+  ]
+}

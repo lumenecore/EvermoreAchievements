@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:obsidian"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.between_worlds.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.between_worlds.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

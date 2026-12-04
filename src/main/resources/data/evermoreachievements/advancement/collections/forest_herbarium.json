@@ -1,0 +1,53 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_leaves"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.forest_herbarium.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.forest_herbarium.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "leaves_oak": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_spruce": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_birch": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_jungle": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_acacia": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_dark_oak": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_mangrove": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_cherry": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_azalea": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_flowering_azalea": {
+      "trigger": "minecraft:impossible"
+    },
+    "leaves_pale_oak": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

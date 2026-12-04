@@ -1,0 +1,46 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:polished_blackstone_bricks"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.nether_architecture.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.nether_architecture.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bastion_bridge": {
+      "trigger": "minecraft:impossible"
+    },
+    "bastion_hoglin_stable": {
+      "trigger": "minecraft:impossible"
+    },
+    "bastion_housing_units": {
+      "trigger": "minecraft:impossible"
+    },
+    "bastion_treasure_room": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "bastion_bridge"
+    ],
+    [
+      "bastion_hoglin_stable"
+    ],
+    [
+      "bastion_housing_units"
+    ],
+    [
+      "bastion_treasure_room"
+    ]
+  ]
+}

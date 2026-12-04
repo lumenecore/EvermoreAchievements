@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "ru.lumenecore.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftMixin",
+    "ClientAdvancementsAccessor",
+    "ClientAdvancementsMixin",
+    "PlayerAdvancementsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

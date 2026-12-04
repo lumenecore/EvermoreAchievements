@@ -1,0 +1,74 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.barter_deal.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.barter_deal.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "barter_enchanted_book": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_iron_boots": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_fire_resistance_potion": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_splash_potion": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_water_bottle": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_iron_nugget": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_ender_pearl": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_string": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_quartz": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_obsidian": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_crying_obsidian": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_fire_charge": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_leather": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_soul_sand": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_nether_brick": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_spectral_arrow": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_gravel": {
+      "trigger": "minecraft:impossible"
+    },
+    "barter_blackstone": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

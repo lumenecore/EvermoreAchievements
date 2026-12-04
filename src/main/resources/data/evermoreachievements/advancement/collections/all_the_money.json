@@ -1,0 +1,53 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.all_the_money.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.all_the_money.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "material_amethyst": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_copper": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_diamond": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_emerald": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_gold": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_iron": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_lapis": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_netherite": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_quartz": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_redstone": {
+      "trigger": "minecraft:impossible"
+    },
+    "material_resin": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

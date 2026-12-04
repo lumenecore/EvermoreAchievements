@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:challenges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:bedrock"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.challenges.above_the_roof.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.challenges.above_the_roof.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

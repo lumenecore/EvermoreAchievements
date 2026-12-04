@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:piglin_brute_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.brutality_is_punished.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.brutality_is_punished.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

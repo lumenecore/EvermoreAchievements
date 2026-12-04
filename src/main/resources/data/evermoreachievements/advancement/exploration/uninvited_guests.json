@@ -1,0 +1,59 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:white_banner",
+      "components": {
+        "minecraft:banner_patterns": [
+          {
+            "pattern": "minecraft:rhombus",
+            "color": "cyan"
+          },
+          {
+            "pattern": "minecraft:stripe_bottom",
+            "color": "light_gray"
+          },
+          {
+            "pattern": "minecraft:stripe_center",
+            "color": "gray"
+          },
+          {
+            "pattern": "minecraft:border",
+            "color": "light_gray"
+          },
+          {
+            "pattern": "minecraft:stripe_middle",
+            "color": "black"
+          },
+          {
+            "pattern": "minecraft:half_horizontal",
+            "color": "light_gray"
+          },
+          {
+            "pattern": "minecraft:circle",
+            "color": "light_gray"
+          },
+          {
+            "pattern": "minecraft:border",
+            "color": "black"
+          }
+        ]
+      }
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.uninvited_guests.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.uninvited_guests.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

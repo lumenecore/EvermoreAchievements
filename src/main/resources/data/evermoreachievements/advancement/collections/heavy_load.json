@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:donkey_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.heavy_load.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.heavy_load.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

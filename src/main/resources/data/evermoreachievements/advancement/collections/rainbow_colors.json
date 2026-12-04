@@ -1,0 +1,118 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:pink_dye"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.rainbow_colors.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.rainbow_colors.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dye_white_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_orange_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_magenta_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_light_blue_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_yellow_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_lime_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_pink_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_gray_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_light_gray_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_cyan_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_purple_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_blue_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_brown_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_green_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_red_dye": {
+      "trigger": "minecraft:impossible"
+    },
+    "dye_black_dye": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "dye_white_dye"
+    ],
+    [
+      "dye_orange_dye"
+    ],
+    [
+      "dye_magenta_dye"
+    ],
+    [
+      "dye_light_blue_dye"
+    ],
+    [
+      "dye_yellow_dye"
+    ],
+    [
+      "dye_lime_dye"
+    ],
+    [
+      "dye_pink_dye"
+    ],
+    [
+      "dye_gray_dye"
+    ],
+    [
+      "dye_light_gray_dye"
+    ],
+    [
+      "dye_cyan_dye"
+    ],
+    [
+      "dye_purple_dye"
+    ],
+    [
+      "dye_blue_dye"
+    ],
+    [
+      "dye_brown_dye"
+    ],
+    [
+      "dye_green_dye"
+    ],
+    [
+      "dye_red_dye"
+    ],
+    [
+      "dye_black_dye"
+    ]
+  ]
+}

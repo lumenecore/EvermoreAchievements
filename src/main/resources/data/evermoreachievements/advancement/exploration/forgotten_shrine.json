@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:smooth_sandstone"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.exploration.forgotten_shrine.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.exploration.forgotten_shrine.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

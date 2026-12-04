@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:trader_llama_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.last_spit.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.last_spit.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

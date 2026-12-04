@@ -1,0 +1,76 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:saddle"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.with_the_wind.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.with_the_wind.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ride_horse": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_donkey": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_mule": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_camel": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_pig": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_strider": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_skeleton_horse": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_zombie_horse": {
+      "trigger": "minecraft:impossible"
+    },
+    "ride_llama": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "ride_horse"
+    ],
+    [
+      "ride_donkey"
+    ],
+    [
+      "ride_mule"
+    ],
+    [
+      "ride_camel"
+    ],
+    [
+      "ride_pig"
+    ],
+    [
+      "ride_strider"
+    ],
+    [
+      "ride_skeleton_horse"
+    ],
+    [
+      "ride_zombie_horse"
+    ],
+    [
+      "ride_llama"
+    ]
+  ]
+}

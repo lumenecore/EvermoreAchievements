@@ -1,0 +1,136 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_13"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.music_brought_us_together.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.music_brought_us_together.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "disc_music_disc_11": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_13": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_5": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_blocks": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_cat": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_chirp": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_creator": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_creator_music_box": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_far": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_mall": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_mellohi": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_otherside": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_pigstep": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_precipice": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_relic": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_stal": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_strad": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_wait": {
+      "trigger": "minecraft:impossible"
+    },
+    "disc_music_disc_ward": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "disc_music_disc_11"
+    ],
+    [
+      "disc_music_disc_13"
+    ],
+    [
+      "disc_music_disc_5"
+    ],
+    [
+      "disc_music_disc_blocks"
+    ],
+    [
+      "disc_music_disc_cat"
+    ],
+    [
+      "disc_music_disc_chirp"
+    ],
+    [
+      "disc_music_disc_creator"
+    ],
+    [
+      "disc_music_disc_creator_music_box"
+    ],
+    [
+      "disc_music_disc_far"
+    ],
+    [
+      "disc_music_disc_mall"
+    ],
+    [
+      "disc_music_disc_mellohi"
+    ],
+    [
+      "disc_music_disc_otherside"
+    ],
+    [
+      "disc_music_disc_pigstep"
+    ],
+    [
+      "disc_music_disc_precipice"
+    ],
+    [
+      "disc_music_disc_relic"
+    ],
+    [
+      "disc_music_disc_stal"
+    ],
+    [
+      "disc_music_disc_strad"
+    ],
+    [
+      "disc_music_disc_wait"
+    ],
+    [
+      "disc_music_disc_ward"
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:challenges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:fire_charge"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.challenges.blind_sniper.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.challenges.blind_sniper.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:anvil"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.blacksmith_life.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.blacksmith_life.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "anvil": {
+      "trigger": "minecraft:impossible"
+    },
+    "chipped_anvil": {
+      "trigger": "minecraft:impossible"
+    },
+    "damaged_anvil": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "anvil"
+    ],
+    [
+      "chipped_anvil"
+    ],
+    [
+      "damaged_anvil"
+    ]
+  ]
+}

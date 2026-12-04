@@ -1,0 +1,154 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:orange_tulip"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.gift_for_mom.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.gift_for_mom.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "flower_dandelion": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_poppy": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_blue_orchid": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_allium": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_azure_bluet": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_red_tulip": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_orange_tulip": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_white_tulip": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_pink_tulip": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_oxeye_daisy": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_cornflower": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_lily_of_the_valley": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_wither_rose": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_sunflower": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_lilac": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_rose_bush": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_peony": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_torchflower": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_pitcher_plant": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_cactus_flower": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_wildflowers": {
+      "trigger": "minecraft:impossible"
+    },
+    "flower_pink_petals": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "flower_dandelion"
+    ],
+    [
+      "flower_poppy"
+    ],
+    [
+      "flower_blue_orchid"
+    ],
+    [
+      "flower_allium"
+    ],
+    [
+      "flower_azure_bluet"
+    ],
+    [
+      "flower_red_tulip"
+    ],
+    [
+      "flower_orange_tulip"
+    ],
+    [
+      "flower_white_tulip"
+    ],
+    [
+      "flower_pink_tulip"
+    ],
+    [
+      "flower_oxeye_daisy"
+    ],
+    [
+      "flower_cornflower"
+    ],
+    [
+      "flower_lily_of_the_valley"
+    ],
+    [
+      "flower_wither_rose"
+    ],
+    [
+      "flower_sunflower"
+    ],
+    [
+      "flower_lilac"
+    ],
+    [
+      "flower_rose_bush"
+    ],
+    [
+      "flower_peony"
+    ],
+    [
+      "flower_torchflower"
+    ],
+    [
+      "flower_pitcher_plant"
+    ],
+    [
+      "flower_cactus_flower"
+    ],
+    [
+      "flower_wildflowers"
+    ],
+    [
+      "flower_pink_petals"
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_skeleton_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.off_with_their_head.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.off_with_their_head.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

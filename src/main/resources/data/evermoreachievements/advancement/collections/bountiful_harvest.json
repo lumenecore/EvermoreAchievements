@@ -1,0 +1,112 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:sweet_berries"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.bountiful_harvest.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.bountiful_harvest.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crop_wheat": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_carrot": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_potato": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_beetroot": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_pumpkin": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_melon": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_cocoa_beans": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_sugar_cane": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_cactus": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_sweet_berries": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_glow_berries": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_nether_wart": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_bamboo": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_kelp": {
+      "trigger": "minecraft:impossible"
+    },
+    "crop_sea_pickle": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "crop_wheat"
+    ],
+    [
+      "crop_carrot"
+    ],
+    [
+      "crop_potato"
+    ],
+    [
+      "crop_beetroot"
+    ],
+    [
+      "crop_pumpkin"
+    ],
+    [
+      "crop_melon"
+    ],
+    [
+      "crop_cocoa_beans"
+    ],
+    [
+      "crop_sugar_cane"
+    ],
+    [
+      "crop_cactus"
+    ],
+    [
+      "crop_sweet_berries"
+    ],
+    [
+      "crop_glow_berries"
+    ],
+    [
+      "crop_nether_wart"
+    ],
+    [
+      "crop_bamboo"
+    ],
+    [
+      "crop_kelp"
+    ],
+    [
+      "crop_sea_pickle"
+    ]
+  ]
+}

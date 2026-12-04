@@ -1,0 +1,23 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:cod_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.fish_of_my_dreams.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.fish_of_my_dreams.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

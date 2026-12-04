@@ -1,0 +1,160 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:angler_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.piece_by_piece.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.piece_by_piece.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "shard_angler_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_archer_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_arms_up_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_blade_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_brewer_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_burn_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_danger_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_explorer_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_flow_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_friend_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_guster_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_heart_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_heartbreak_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_howl_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_miner_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_mourner_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_plenty_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_prize_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_scrape_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_sheaf_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_shelter_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_skull_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    },
+    "shard_snort_pottery_sherd": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "shard_angler_pottery_sherd"
+    ],
+    [
+      "shard_archer_pottery_sherd"
+    ],
+    [
+      "shard_arms_up_pottery_sherd"
+    ],
+    [
+      "shard_blade_pottery_sherd"
+    ],
+    [
+      "shard_brewer_pottery_sherd"
+    ],
+    [
+      "shard_burn_pottery_sherd"
+    ],
+    [
+      "shard_danger_pottery_sherd"
+    ],
+    [
+      "shard_explorer_pottery_sherd"
+    ],
+    [
+      "shard_flow_pottery_sherd"
+    ],
+    [
+      "shard_friend_pottery_sherd"
+    ],
+    [
+      "shard_guster_pottery_sherd"
+    ],
+    [
+      "shard_heart_pottery_sherd"
+    ],
+    [
+      "shard_heartbreak_pottery_sherd"
+    ],
+    [
+      "shard_howl_pottery_sherd"
+    ],
+    [
+      "shard_miner_pottery_sherd"
+    ],
+    [
+      "shard_mourner_pottery_sherd"
+    ],
+    [
+      "shard_plenty_pottery_sherd"
+    ],
+    [
+      "shard_prize_pottery_sherd"
+    ],
+    [
+      "shard_scrape_pottery_sherd"
+    ],
+    [
+      "shard_sheaf_pottery_sherd"
+    ],
+    [
+      "shard_shelter_pottery_sherd"
+    ],
+    [
+      "shard_skull_pottery_sherd"
+    ],
+    [
+      "shard_snort_pottery_sherd"
+    ]
+  ]
+}

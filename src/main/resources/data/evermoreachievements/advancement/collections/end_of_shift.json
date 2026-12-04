@@ -1,0 +1,64 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:spawner"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.end_of_shift.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.end_of_shift.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "spawner_zombie": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_skeleton": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_spider": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_cave_spider": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_silverfish": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_blaze": {
+      "trigger": "minecraft:impossible"
+    },
+    "spawner_magma_cube": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "spawner_zombie"
+    ],
+    [
+      "spawner_skeleton"
+    ],
+    [
+      "spawner_spider"
+    ],
+    [
+      "spawner_cave_spider"
+    ],
+    [
+      "spawner_silverfish"
+    ],
+    [
+      "spawner_blaze"
+    ],
+    [
+      "spawner_magma_cube"
+    ]
+  ]
+}

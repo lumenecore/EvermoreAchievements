@@ -1,0 +1,40 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:blue_ice"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.cold_calculation.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.cold_calculation.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ice": {
+      "trigger": "minecraft:impossible"
+    },
+    "packed_ice": {
+      "trigger": "minecraft:impossible"
+    },
+    "blue_ice": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "ice"
+    ],
+    [
+      "packed_ice"
+    ],
+    [
+      "blue_ice"
+    ]
+  ]
+}

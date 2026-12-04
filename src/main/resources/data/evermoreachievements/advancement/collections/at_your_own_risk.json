@@ -1,0 +1,47 @@
+{
+  "parent": "evermoreachievements:collections/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:suspicious_stew"
+    },
+    "title": {
+      "translate": "advancements.evermoreachievements.collections.at_your_own_risk.title"
+    },
+    "description": {
+      "translate": "advancements.evermoreachievements.collections.at_your_own_risk.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "stew_night_vision": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_jump_boost": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_weakness": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_blindness": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_poison": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_saturation": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_fire_resistance": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_wither": {
+      "trigger": "minecraft:impossible"
+    },
+    "stew_regeneration": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
